@@ -75,7 +75,7 @@ error instead of staying on the “Building PDF…” spinner.
 ## Theme presets
 
 Choose **Theme template** in the settings drawer. **Navy Deck** is the default.
-All nine presets are exact Mint Deck clones — same Poppins face, 10 pt size,
+All nineteen presets are exact Mint Deck clones — same Poppins face, 10 pt size,
 1.68/11 spacing and relaxed margins — with their own palette. Only the Poppins
 face is embedded.
 
@@ -90,8 +90,18 @@ face is embedded.
 | Teal Deck | `tealdeck` | Teal `#115e59` |
 | Light Gray Deck | `lightgraydeck` | Gray `#6b7280` |
 | Light Black Deck | `lightblackdeck` | Charcoal `#27272a` |
+| Crimson Deck | `crimsondeck` | Deep red `#9f1239` |
+| Amber Deck | `amberdeck` | Amber `#b45309` |
+| Royal Deck | `royaldeck` | Royal blue `#1e40af` |
+| Emerald Deck | `emeralddeck` | Emerald `#047857` |
+| Slate Deck | `slatedeck` | Slate `#334155` |
+| Rose Deck | `rosedeck` | Rose `#9d174d` |
+| Cyan Deck | `cyandeck` | Cyan `#0e7490` |
+| Forest Deck | `forestdeck` | Forest green `#14532d` |
+| Bronze Deck | `bronzedeck` | Bronze `#78350f` |
+| Plum Deck | `plumdeck` | Plum `#581c87` |
 
-Mint and Navy keep neutral headings; the other seven presets colour H1–H3 and
+Mint and Navy keep neutral headings; the other seventeen presets colour H1–H3 and
 the blockquote bar with their palette colour. Links are always GitHub-style
 light blue (`#58a6ff`). All presets use the same clean table style: a dark
 header in the theme's primary colour with white text, very subtly striped white

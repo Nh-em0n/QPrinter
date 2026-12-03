@@ -104,6 +104,56 @@
       label: 'Light Black Deck', fontFamily: 'geometric', fontSize: 10,
       lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
       primary: '#27272a', justify: false, runningHead: true, coloredHeadings: true
+    },
+    crimsondeck: {
+      label: 'Crimson Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#9f1239', justify: false, runningHead: true, coloredHeadings: true
+    },
+    amberdeck: {
+      label: 'Amber Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#b45309', justify: false, runningHead: true, coloredHeadings: true
+    },
+    royaldeck: {
+      label: 'Royal Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#1e40af', justify: false, runningHead: true, coloredHeadings: true
+    },
+    emeralddeck: {
+      label: 'Emerald Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#047857', justify: false, runningHead: true, coloredHeadings: true
+    },
+    slatedeck: {
+      label: 'Slate Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#334155', justify: false, runningHead: true, coloredHeadings: true
+    },
+    rosedeck: {
+      label: 'Rose Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#9d174d', justify: false, runningHead: true, coloredHeadings: true
+    },
+    cyandeck: {
+      label: 'Cyan Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#0e7490', justify: false, runningHead: true, coloredHeadings: true
+    },
+    forestdeck: {
+      label: 'Forest Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#14532d', justify: false, runningHead: true, coloredHeadings: true
+    },
+    bronzedeck: {
+      label: 'Bronze Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#78350f', justify: false, runningHead: true, coloredHeadings: true
+    },
+    plumdeck: {
+      label: 'Plum Deck', fontFamily: 'geometric', fontSize: 10,
+      lineHeight: 1.68, paragraphGap: 11, margin: 'relaxed',
+      primary: '#581c87', justify: false, runningHead: true, coloredHeadings: true
     }
   };
 
